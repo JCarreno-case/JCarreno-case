@@ -1,7 +1,4 @@
-## Hi there 👋
-
-<!--
-**JCarreno-case/JCarreno-case** is a ✨ _special_ ✨ reposi# 💫 About Me:
+# 💫 About Me:
 Computer Science Engineer | Fullstack & Mobile Architect | IoT Explorer 📡🌐<br><br>Crafting scalable digital solutions and bridging the gap between hardware and software.<br><br>⚡ Disciplined by nature: Marathoner 🏃‍♂️ & Boxer 🥊
 
 
@@ -18,5 +15,4 @@ Computer Science Engineer | Fullstack & Mobile Architect | IoT Explorer 📡🌐
 ---
 [![](https://visitcount.itsvg.in/api?id=JCarreno-case&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->tory because its `README.md` (this file) appears on your GitHub profile.
-
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
